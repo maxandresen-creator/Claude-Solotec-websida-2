@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — Solotec Energiteknik</title>
+<meta name="description" content="Kontakta Solotec Energiteknik för solceller, batterilager eller elbilsladdare. Ring 042-543 81, mejla solkraft@solotec.se eller skicka en offertförfrågan.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="Solotec Energiteknik"></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="tjanster.html">Tjänster</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="kontakt.html" class="active">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:042-54381" class="nav-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span class="full">042-543 81</span>
+      </a>
+      <a href="kontakt.html" class="btn btn-primary">Begär offert</a>
+    </div>
+    <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="page-header" style="padding-bottom: 64px;">
+  <div class="container" style="max-width:760px;">
+    <span class="eyebrow">Kontakt</span>
+    <h1>Berätta om er anläggning</h1>
+    <p class="lede">Solceller, batteri, laddare eller en kombination — skriv kort vad ni behöver så återkommer vi med ett förslag.</p>
+  </div>
+</section>
+
+<section style="padding-top: 56px;">
+  <div class="container contact-grid">
+
+    <div class="contact-info-card">
+      <h3>Kontaktuppgifter</h3>
+      <div class="contact-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <a href="tel:042-54381">042-543 81</a>
+      </div>
+      <div class="contact-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9 7 9-7M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
+        <a href="mailto:solkraft@solotec.se">solkraft@solotec.se</a>
+      </div>
+      <div class="contact-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        <span>Bas i nordvästra Skåne — uppdrag i hela Sverige</span>
+      </div>
+      <div class="thread" style="background:rgba(255,255,255,.15); margin: 26px 0;"></div>
+      <p style="font-size:.88rem; color:rgba(255,255,255,.65); margin:0;">Underleverantör till Höganäs Energi, Öresundskraft och Bjärekraft.</p>
+    </div>
+
+    <div>
+      <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact"/>
+        <p style="position:absolute; left:-9999px;">
+          <label>Lämna detta fält tomt: <input name="bot-field"/></label>
+        </p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Namn*</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="email">E-post*</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="service">Vad gäller det?</label>
+            <select id="service" name="service">
+              <option value="Solceller">Solceller</option>
+              <option value="Batterilager">Batterilager</option>
+              <option value="Elbilsladdare">Elbilsladdare</option>
+              <option value="Vet inte än">Vet inte än / kombination</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Meddelande*</label>
+          <textarea id="message" name="message" required placeholder="Berätta kort om taket, elbilen eller behovet ni har."></textarea>
+        </div>
+
+        <p class="form-note">* Obligatoriska fält. Vi använder uppgifterna enbart för att kunna återkomma till er om förfrågan.</p>
+
+        <div>
+          <button type="submit" class="btn btn-primary">Skicka förfrågan</button>
+        </div>
+      </form>
+
+      <div id="form-success">
+        <h3>Tack för er förfrågan!</h3>
+        <p style="color:var(--ink-soft); margin:0;">Vi har tagit emot ert meddelande och återkommer så snart vi kan.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="assets/logo.png" alt="Solotec Energiteknik">
+      <p>Solceller, batterilager och elbilsladdare — monterat av elektriker med rötter sedan 2002. Verksamma i hela Sverige.</p>
+    </div>
+    <div>
+      <h4>Tjänster</h4>
+      <ul>
+        <li><a href="tjanster.html#solceller">Solceller</a></li>
+        <li><a href="tjanster.html#batteri">Batterilager</a></li>
+        <li><a href="tjanster.html#laddare">Elbilsladdare</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <ul>
+        <li><a href="tel:042-54381">042-543 81</a></li>
+        <li><a href="mailto:solkraft@solotec.se">solkraft@solotec.se</a></li>
+        <li><a href="kontakt.html">Kontaktformulär</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Solotec Energiteknik AB</span>
+    <span>Hem · Tjänster · Om oss · Kontakt</span>
+  </div>
+</footer>
+
+<!-- Hidden form duplicate so Netlify's build-time HTML parser detects the form (required since the visible form is also submitted via JS) -->
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="text" name="name"/>
+  <input type="tel" name="phone"/>
+  <input type="email" name="email"/>
+  <select name="service"><option>Solceller</option><option>Batterilager</option><option>Elbilsladdare</option><option>Vet inte än</option></select>
+  <textarea name="message"></textarea>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
