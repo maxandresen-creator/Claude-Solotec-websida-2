@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referens — Projekt | Solotec Energiteknik</title>
+<meta name="description" content="Se tidigare installationer av solceller, batterilager och elbilsladdare utförda av Solotec Energiteknik i hela Sverige.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="Solotec Energiteknik"></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="tjanster.html">Tjänster</a></li>
+        <li><a href="referens.html" class="active">Referens</a></li>
+        <li><a href="foretag.html">Företag</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:042-54381" class="nav-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span class="full">042-543 81</span>
+      </a>
+      <a href="kontakt.html" class="btn btn-primary">Begär offert</a>
+    </div>
+    <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="page-header" style="padding-bottom: 64px;">
+  <div class="container" style="max-width:760px;">
+    <span class="eyebrow">Referens</span>
+    <h1>Projekt vi är stolta över</h1>
+    <p class="lede">Från villatak i Skåne till industrianläggningar i hela Sverige — här är ett urval av de installationer vi genomfört.</p>
+  </div>
+</section>
+
+<section style="padding-top: 32px;">
+  <div class="container">
+
+    <!-- 
+      ============================================================
+      INSTRUKTION FÖR ATT LÄGGA TILL NYA PROJEKT:
+      1. Kopiera ett av projekt-korten nedan (från <a class="project-card"> till </a>)
+      2. Byt ut texten i href till er nya projektfil, t.ex. "projekt-2.html"
+      3. Byt ut texten i project-type-tag (Solceller / Batterilager / Elbilsladdare / Kombination)
+      4. Ändra projektnamn och ort
+      5. För att lägga till en riktig bild: ta bort <div class="cover-placeholder">...</div>
+         och ersätt med: <img src="assets/projektbilder/namn.jpg" alt="Beskriv bilden">
+      ============================================================
+    -->
+
+    <div class="project-grid">
+
+      <!-- PROJEKT 1 -->
+      <a href="projekt-1.html" class="project-card">
+        <div class="project-cover">
+          <div class="cover-placeholder">Projektbild läggs till här</div>
+          <span class="project-type-tag">Solceller</span>
+        </div>
+        <div class="project-info">
+          <h3>Villainstallation, Ängelholm</h3>
+          <span class="proj-sub">10 kWp · Takmontering · 2024</span>
+        </div>
+      </a>
+
+      <!-- PROJEKT 2 — Platshållare, fyll i när ni har ett projekt -->
+      <a href="#" class="project-card" style="opacity:.55; pointer-events:none;">
+        <div class="project-cover">
+          <div class="cover-placeholder">Kommer snart</div>
+          <span class="project-type-tag">Batterilager</span>
+        </div>
+        <div class="project-info">
+          <h3>Projekt kommer snart</h3>
+          <span class="proj-sub">Fyll i projektinfo här</span>
+        </div>
+      </a>
+
+      <!-- PROJEKT 3 — Platshållare -->
+      <a href="#" class="project-card" style="opacity:.55; pointer-events:none;">
+        <div class="project-cover">
+          <div class="cover-placeholder">Kommer snart</div>
+          <span class="project-type-tag">Elbilsladdare</span>
+        </div>
+        <div class="project-info">
+          <h3>Projekt kommer snart</h3>
+          <span class="proj-sub">Fyll i projektinfo här</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" style="margin-top: clamp(40px,6vw,80px);">
+  <div class="container" style="text-align:center;">
+    <h2>Vill ni se fler projekt eller begära offert?</h2>
+    <p class="lede" style="margin-left:auto;margin-right:auto;">Hör av er — vi berättar gärna mer om vad vi gjort och vad vi kan göra för er.</p>
+    <a href="kontakt.html" class="btn" style="background:var(--green-deep);color:#fff;">Begär offert</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="assets/logo.png" alt="Solotec Energiteknik" class="footer-main-logo">
+      <p>Solceller, batterilager och elbilsladdare — monterat av elektriker med rötter sedan 2002. Verksamma i hela Sverige.</p>
+      <div class="footer-affiliations">
+        <img src="assets/sparc-logo.png" alt="Sparc Group" class="footer-sparc">
+        <img src="assets/reco-top10.png" alt="RECO Topp 10" class="footer-reco">
+      </div>
+    </div>
+    <div>
+      <h4>Tjänster</h4>
+      <ul>
+        <li><a href="tjanster.html#solceller">Solceller</a></li>
+        <li><a href="tjanster.html#batteri">Batterilager</a></li>
+        <li><a href="tjanster.html#laddare">Elbilsladdare</a></li>
+        <li><a href="foretag.html">Lösningar för företag</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <ul>
+        <li><a href="tel:042-54381">042-543 81</a></li>
+        <li><a href="mailto:solkraft@solotec.se">solkraft@solotec.se</a></li>
+        <li>Älvdalsgatan 9<br>262 73 Ängelholm</li>
+        <li><a href="kontakt.html">Kontaktformulär</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Solotec Energiteknik AB — En del av Sparc Group</span>
+    <span>Hem · Tjänster · Referens · Företag · Om oss · Kontakt</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
